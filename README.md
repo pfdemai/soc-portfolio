@@ -1,4 +1,4 @@
-# SOC Portfolio — &lt;Ton nom&gt;
+# SOC Portfolio
 
 > Write-ups d'investigations défensives (SOC / blue team) et d'exercices offensifs, réalisés sur des plateformes de labs (TryHackMe, CyberDefenders, LetsDefend, BTLO).
 
