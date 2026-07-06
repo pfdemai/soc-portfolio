@@ -17,7 +17,7 @@ Chaque write-up couvre une brique du métier d'analyste SOC. La progression se l
 | [Phishing](writeups/phishing/) | Analyse d'e-mail, pièces jointes, en-têtes | _à venir_ |
 | [Threat hunting](writeups/threat-hunting/) | Chasse proactive, hypothèses, MITRE ATT&CK | _à venir_ |
 | [Analyse de malware](writeups/malware-analysis/) | Analyse statique / dynamique, IOCs | _à venir_ |
-| [Penetration testing](writeups/penetration-testing/) | Exploitation web, élévation de privilèges | [Ironhackable](writeups/penetration-testing/Ironhackable/Ironhackable.md) |
+| [Penetration testing](writeups/penetration-testing/) | Exploitation web, élévation de privilèges | [Ironhackable](writeups/penetration-testing/Ironhackable.md) |
 
 <!-- Mets à jour la colonne "Write-ups" avec un lien à chaque nouveau fichier. -->
 
