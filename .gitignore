@@ -1,0 +1,10 @@
+# Générateur de site
+site/
+_site/
+dist/
+node_modules/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
