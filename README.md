@@ -12,7 +12,7 @@ Chaque write-up couvre une brique du métier d'analyste SOC :
 |--------|---------------------|-----------|
 | [Forensics réseau](writeups/network-forensics/) | Analyse de trafic, détection C2, exfiltration | [Carnage](writeups/network-forensics/carnage.md) _(brouillon)_ |
 | [Endpoint Windows](writeups/endpoint-windows/) | Event logs, persistance, Sysmon | _à venir_ |
-| [Réponse à incident](writeups/incident-response/) | Chaîne d'attaque complète, corrélation multi-sources | _à venir_ |
+| [Réponse à incident](writeups/incident-response/) | Chaîne d'attaque complète, corrélation multi-sources | [Boogeyman 2](writeups/incident-response/boogeyman-2.md) |
 | [Phishing](writeups/phishing/) | Analyse d'e-mail, pièces jointes, en-têtes | _à venir_ |
 | [Threat hunting](writeups/threat-hunting/) | Chasse proactive, hypothèses, MITRE ATT&CK | _à venir_ |
 | [Analyse de malware](writeups/malware-analysis/) | Analyse statique / dynamique, IOCs | _à venir_ |
